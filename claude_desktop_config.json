@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "royal-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://YOUR-SITE.com/wp-json/royal-mcp/v1/mcp",
+        "--header",
+        "Authorization:Bearer YOUR_API_KEY_HERE"
+      ]
+    }
+  }
+}
